@@ -1,0 +1,32 @@
+# Model weights - published to Hugging Face Hub, not tracked here
+models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Third-party repo - clone separately, see README
+M-ABSA-main/
+
+# Scraped article content (third-party copyright) and derived CSVs
+data/*.csv
+data/*.docx
+data/preprocessed_*.txt
+
+# Third-party datasets - see README for how to obtain
+data/Laptops Train.xml
+data/acl_14.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+*.egg-info/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
