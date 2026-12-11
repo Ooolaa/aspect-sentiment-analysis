@@ -1,5 +1,10 @@
 # Aspect-Based Sentiment Analysis
 
+[![Base model](https://img.shields.io/badge/%F0%9F%A4%97_base_model-deberta--v3--base--absa--v1.1-FFD21E)](https://huggingface.co/yangheng/deberta-v3-base-absa-v1.1)
+[![Best dev F1](https://img.shields.io/badge/dev_macro--F1-0.660-success)](#results)
+[![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](requirements.txt)
+[![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+
 Fine-tuning and evaluating aspect-based sentiment analysis (ABSA) models, plus the
 scrapers and annotation tooling used to build a think-tank article corpus.
 
@@ -110,6 +115,14 @@ python evaluation/test_brat_setfit.py
 
 `preprocessing/modify.py` rewrites its input **in place** and takes the target as
 an argument: `python preprocessing/modify.py data/test_hu.txt`.
+
+## Citing
+
+GitHub's **Cite this repository** button gives a citation from
+[`CITATION.cff`](CITATION.cff).
+
+This repo supersedes [SeedSent](https://github.com/Ooolaa/SeedSent), an earlier
+snapshot of the same code, now archived.
 
 ## Known limitations
 

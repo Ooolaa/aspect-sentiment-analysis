@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or the BRAT annotations, please cite it as below."
+type: software
+title: "Aspect-Based Sentiment Analysis: DeBERTa-v3 fine-tuned on M-ABSA"
+authors:
+  - family-names: Chen
+    given-names: Jyong-Jia
+repository-code: "https://github.com/Ooolaa/aspect-sentiment-analysis"
+license: MIT
+keywords:
+  - aspect-based sentiment analysis
+  - DeBERTa-v3
+  - M-ABSA
+  - SemEval-2014
